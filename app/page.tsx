@@ -36,7 +36,7 @@ export default function Home() {
   const services = [
     {
       title: "MERN Stack Development",
-      description: "Building robust, scalable, and secure full-stack web applications using MongoDB, Express, React, and Node.js.",
+      description: "Building robust, scalable, and secure full-stack web applications using MYSQL, Express, React, and Node.js.",
       icon: <Database className="w-6 h-6" />,
     },
     {
@@ -211,21 +211,26 @@ export default function Home() {
                 <Code className="w-24 h-24 text-cyan-500/50" />
               </div>
             </motion.div>
-            <div>
-              <h2 className="text-3xl font-bold text-white mb-6">Passionate about clean code and modern design.</h2>
-              <div className="space-y-4 text-slate-400">
-                <p>
-                I am a <strong className="text-white"> Software Engineer</strong>, bringing a unique perspective and a relentless work ethic to every project.
-                </p>
-                <p>
-                  With a solid background in <span className="text-cyan-400">Software Engineering</span> I bridge the gap between complex technical challenges and intuitive user experiences.
-                </p>
-                <p>
-                 I previously worked at <strong className="text-white">Horizon Tech, Islamabad</strong>, 
-                 where I delivered high-impact solutions for global clients.
-                </p>
-              </div>
-            </div>
+          <div>
+  <h2 className="text-3xl font-bold text-white mb-6">
+    Passionate about clean code and modern design.
+  </h2>
+  <div className="space-y-4 text-slate-400">
+    <p>
+      Dedicated to writing <span className="text-cyan-400">clean, efficient code</span> 
+      and crafting <span className="text-cyan-400">modern, intuitive digital experiences</span> that users love.
+    </p>
+    <p>
+      Experienced in <span className="text-cyan-400">MERN Stack and WordPress Development</span>, 
+      building scalable, maintainable, and high-performance applications.
+    </p>
+    <p>
+      Driven by a passion for <span className="text-cyan-400">innovative design</span> and 
+      <span className="text-cyan-400">user-focused solutions</span>, bridging technical complexity with seamless experiences.
+    </p>
+  </div>
+</div>
+
           </div>
         </div>
       </section>
