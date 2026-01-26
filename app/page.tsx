@@ -387,7 +387,6 @@ export default function Home() {
       {/* Experience Section (Brief) */}
       <section id="experience" className="py-24 px-6 border-t border-white/5">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center justify-between">
-          <h2 className="text-3xl font-bold text-white mb-6">Work Experience</h2>
           <div className="flex-1">
             <h2 className="text-3xl font-bold text-white mb-6">Currently making impact at Horizon Tech.</h2>
             <ul className="space-y-4">
