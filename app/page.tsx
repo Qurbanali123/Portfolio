@@ -429,7 +429,7 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-6">
             <a 
-              href="qurbanaliatish@gmail.com" 
+              href="mailto:qurbanaliatish@gmail.com" 
               className="px-10 py-5 rounded-full bg-white text-black font-black text-lg hover:bg-cyan-400 transition-all flex items-center justify-center gap-3"
             >
               <Mail className="w-5 h-5" /> Say Hello
