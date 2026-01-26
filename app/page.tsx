@@ -120,7 +120,7 @@ export default function Home() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-5xl md:text-8xl font-black tracking-tight text-white mb-8"
           >
-            Building the <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">future</span> of web.
+            Building the <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600">future</span> of web
           </motion.h1>
 
           <motion.p
@@ -129,8 +129,10 @@ export default function Home() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-slate-400 text-lg md:text-xl max-w-2xl leading-relaxed mb-12"
           >
-            I&apos;m Qurban Ali, a MERN & WordPress specialist dedicated to creating 
-            high-performance digital experiences with cutting-edge technologies.
+            I&apos;m Qurban Ali, a Software Engineer specializing in MERN Stack and WordPress
+             development, passionate about creating high-performance and scalable digital solutions.
+              I leverage cutting-edge technologies to deliver secure, responsive, and impactful web experiences
+               that meet modern business needs.
           </motion.p>
 
           <motion.div
@@ -219,8 +221,8 @@ export default function Home() {
                   With a solid background in <span className="text-cyan-400">Software Engineering</span> I bridge the gap between complex technical challenges and intuitive user experiences.
                 </p>
                 <p>
-                  Currently working at <strong className="text-white">Horizon Tech, Islamabad</strong>, 
-                  delivering high-impact solutions for global clients.
+                 I previously worked at <strong className="text-white">Horizon Tech, Islamabad</strong>, 
+                 where I delivered high-impact solutions for global clients.
                 </p>
               </div>
             </div>
@@ -314,8 +316,8 @@ export default function Home() {
         </div>
         <div className="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
           {[
-            "JavaScript", "React.js", "Next.js",
-            "Node.js", "Express.js", "MYSQL", "REST APIs",
+            "HTML5","JavaScript", "React.js", "Next.js",
+            "Node.js", "Express.js", "MYSQL", "REST APIs", 
             "WordPress", "WooCommerce", "Tailwind CSS", "Git", "Blockchain"
           ].map((skill, i) => (
             <motion.span
@@ -388,7 +390,7 @@ export default function Home() {
       <section id="experience" className="py-24 px-6 border-t border-white/5">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center justify-between">
           <div className="flex-1">
-            <h2 className="text-3xl font-bold text-white mb-6">Currently making impact at Horizon Tech.</h2>
+            <h2 className="text-3xl font-bold text-white mb-6">Gained valuable experience at Horizon Tech </h2>
             <ul className="space-y-4">
               {[
                 "Full-stack MERN application development",
@@ -422,7 +424,7 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-6">
             <a 
-              href="mailto:qurbanaliatish@gmail.com" 
+              href="qurbanaliatish@gmail.com" 
               className="px-10 py-5 rounded-full bg-white text-black font-black text-lg hover:bg-cyan-400 transition-all flex items-center justify-center gap-3"
             >
               <Mail className="w-5 h-5" /> Say Hello
