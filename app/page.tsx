@@ -22,7 +22,7 @@ export default function Home() {
   }, []);
 
   const wordpressProjects = [
-    { name: "Multiway - Construction & Logistics", url: "https://multiway.ae/", category: "Corporate" },
+    { name: "Wynd Group", url: "https://wynd.group/", category: "Business Group" },
     { name: "Transport Services Australia", url: "https://aitools.space/transportaustralia/", category: "Services" },
     { name: "Moon Ventures", url: "https://moonventures.com/", category: "Ventures" },
     { name: "Small Wonder Preschool", url: "https://smallwonderpreschool.com/", category: "Education" },
@@ -35,7 +35,7 @@ export default function Home() {
 
   const services = [
     {
-      title: "MERN Stack Development",
+      title: "Frontend Developer",
       description: "Building robust, scalable, and secure full-stack web applications using MYSQL, Express, React, and Node.js.",
       icon: <Database className="w-6 h-6" />,
     },
@@ -129,7 +129,7 @@ export default function Home() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-slate-400 text-lg md:text-xl max-w-2xl leading-relaxed mb-12"
           >
-            I&apos;m Qurban Ali, a Software Engineer specializing in MERN Stack and WordPress
+            I&apos;m Qurban Ali, a Software Engineer specializing in Frontend Development and WordPress
              development, passionate about creating high-performance and scalable digital solutions.
               I leverage cutting-edge technologies to deliver secure, responsive, and impactful web experiences
                that meet modern business needs.
@@ -221,7 +221,7 @@ export default function Home() {
       and crafting <span className="text-cyan-400">modern, intuitive digital experiences</span> that users love.
     </p>
     <p>
-      Experienced in <span className="text-cyan-400">MERN Stack and WordPress Development</span>, 
+      Experienced in <span className="text-cyan-400">Frontend and WordPress Development</span>, 
       building scalable, maintainable, and high-performance applications.
     </p>
     <p>
@@ -322,7 +322,7 @@ export default function Home() {
         <div className="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto">
           {[
             "HTML5","JavaScript", "React.js", "Next.js",
-            "Node.js", "Express.js", "MYSQL", "REST APIs", 
+            "Node.js", "Express.js", "MYSQL","MongoDB", "REST APIs", 
             "WordPress", "WooCommerce", "Tailwind CSS", "Git", "Blockchain"
           ].map((skill, i) => (
             <motion.span
@@ -391,32 +391,80 @@ export default function Home() {
         </div>
       </section>
 
+
       {/* Experience Section (Brief) */}
-      <section id="experience" className="py-24 px-6 border-t border-white/5">
-        <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center justify-between">
-          <div className="flex-1">
-            <h2 className="text-3xl font-bold text-white mb-6">Gained valuable experience at Horizon Tech </h2>
-            <ul className="space-y-4">
-              {[
-                "Full-stack MERN application development",
-                "Scalable WordPress & WooCommerce solutions",
-                "SEO & Performance optimization",
-                "Cross-functional team collaboration"
-              ].map(item => (
-                <li key={item} className="flex items-center gap-3 text-slate-400">
-                  <CheckCircle2 className="w-5 h-5 text-cyan-500 shrink-0" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="p-8 rounded-3xl bg-cyan-500 text-black">
-            <Briefcase className="w-12 h-12 mb-6" />
-            <h3 className="text-2xl font-black mb-2 leading-tight">MERN & WordPress Developer</h3>
-            <p className="font-bold opacity-80">Horizon Tech — Islamabad</p>
-          </div>
-        </div>
-      </section>
+<section id="experience" className="py-24 px-6 border-t border-white/5">
+  <div className="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center justify-between">
+    <div className="flex-1">
+      <h2 className="text-3xl font-bold text-white mb-6">
+        Worked at Devocean Tech (Aug 2024 – Aug 2025)
+      </h2>
+      <ul className="space-y-4">
+        {[
+          "Assisted in frontend and backend web development tasks",
+          "Built responsive and user-friendly web interfaces",
+          "Supported REST API integration",
+          "Customized and managed WordPress websites",
+          "Updated website content and improved functionality",
+          "Collaborated with senior developers on live projects",
+          "Enhanced website performance and optimization"
+        ].map(item => (
+          <li key={item} className="flex items-center gap-3 text-slate-400">
+            <CheckCircle2 className="w-5 h-5 text-cyan-500 shrink-0" />
+            {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div className="p-8 rounded-3xl bg-cyan-500 text-black">
+      <Briefcase className="w-12 h-12 mb-6" />
+      <h3 className="text-2xl font-black mb-2 leading-tight">
+        Web Development 
+      </h3>
+      <p className="font-bold opacity-80">
+        Devocean Tech — August 2024 to August 2025
+      </p>
+    </div>
+  </div>
+</section>
+{/* Experience Section (Brief) */}
+<section id="experience" className="py-24 px-6 border-t border-white/5">
+  <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-12 items-start md:items-center justify-between">
+    
+    {/* Experience Details */}
+    <div className="flex-1">
+      <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
+        Frontend & WordPress Developer at Horizon Tech Services
+      </h2>
+      <ul className="space-y-4 text-base sm:text-lg">
+        {[
+          "Developed responsive and interactive user interfaces using React.js, HTML5, CSS3, and JavaScript",
+          "Converted Figma designs into functional web pages and built reusable UI components",
+          "Customized WordPress themes and integrated plugins like WooCommerce and Elementor",
+          "Created landing pages and corporate websites with optimized performance and SEO",
+          "Integrated REST APIs and ensured smooth data handling",
+          "Collaborated with the team using Git and GitHub for version control"
+        ].map(item => (
+          <li key={item} className="flex items-start sm:items-center gap-3 text-slate-400">
+            <CheckCircle2 className="w-5 h-5 text-cyan-500 shrink-0 mt-1 sm:mt-0" />
+            {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    {/* Experience Card */}
+    <div className="w-full md:w-1/3 p-6 sm:p-8 rounded-3xl bg-cyan-500 text-black flex-shrink-0">
+      <Briefcase className="w-12 h-12 mb-4 sm:mb-6" />
+      <h3 className="text-xl sm:text-2xl font-black mb-2 leading-tight">
+        Frontend & WordPress Developer 
+      </h3>
+      <p className="font-bold opacity-80 text-sm sm:text-base">
+        Horizon Tech Services Pvt. Ltd., Islamabad NUST — Sep 2025 to Feb 2026
+      </p>
+    </div>
+  </div>
+</section>
 
       {/* Contact Section */}
       <section id="contact" className="py-24 md:py-40 px-6 relative overflow-hidden">
@@ -424,7 +472,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <h2 className="text-5xl md:text-7xl font-black text-white mb-8 tracking-tighter">Ready to work <br/> together?</h2>
           <p className="text-slate-400 text-lg mb-12 max-w-xl mx-auto">
-            I&apos;m currently available for freelance projects and full-time engineering roles. 
+            I&apos;m currently available full-time engineering roles. 
             Let&apos;s build something extraordinary.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-6">
